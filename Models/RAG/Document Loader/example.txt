@@ -1,0 +1,4 @@
+This is a simple text file for demonstration purposes.
+It contains multiple lines of text, which can be loaded using a text loader in a document processing pipeline.
+The text loader will read the contents of this file and convert it into a format that can be used for further processing, such as tokenization, embedding, or indexing.
+This allows us to easily integrate the contents of this file into a larger system, such as a retrieval-augmented generation
